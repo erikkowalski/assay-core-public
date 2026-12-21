@@ -1,0 +1,10 @@
+{
+  "audit_log": "audit.jsonl",
+  "models": {
+    "local": {
+      "address": "127.0.0.1:11434",
+      "path": "/v1/chat/completions",
+      "model": "llama3.2"
+    }
+  }
+}

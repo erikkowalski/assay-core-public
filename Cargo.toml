@@ -1,0 +1,33 @@
+[package]
+name = "assay-core"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+
+[[bin]]
+name = "assay"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1.54.1", features = ["rt", "macros", "net", "time", "signal", "io-std", "io-util"] }
+hyper = { version = "1.12.0", features = ["client", "http1"] }
+hyper-util = { version = "0.1.21", features = ["tokio"] }
+http-body-util = "0.1.5"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+# Descriptor-relative directory calls for the Slice 3A workspace (openat, fstat, fdopendir,
+# geteuid) without `unsafe` in Assay.
+rustix = { version = "1.1.6", default-features = false, features = ["std", "fs", "process"] }
+
+[dev-dependencies]
+# Tests also need tokio's byte-reading helpers and channels for the fake model server.
+tokio = { version = "1.54.1", features = ["rt", "rt-multi-thread", "macros", "net", "time", "io-util", "sync"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
