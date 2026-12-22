@@ -4,8 +4,9 @@ Assay Core is the Rust engine behind Assay, a local-first AI assistance
 project. Its command-line interface runs prompts against a configured model
 service and records how requests were authorized and how they ended.
 
-The planned v0.1.0 release is experimental and source-only. Maintenance is
-best-effort. The project has historical verification on macOS.
+[Assay Core v0.1.0](https://github.com/erikkowalski/assay-core-public/releases/tag/v0.1.0) was published on December 22, 2026 as an
+experimental, source-only release. Maintenance is best-effort. The project
+has historical verification on macOS.
 
 ## Why Assay exists
 
@@ -123,7 +124,7 @@ To compare models, configure a second entry named `other`, then run:
   the model service run outside that diagnostic.
 
 See [Security and vulnerability reporting](SECURITY.md) for operating limits
-and the proposed private reporting route.
+and the private reporting route.
 
 ## Verification and research
 
@@ -168,7 +169,7 @@ to the reviewed implementation and test conditions.
 
 ## Project status
 
-The first public source release is in preparation. Prompt streaming and
+v0.1.0 is the first public source release. Prompt streaming and
 comparison are implemented. Workspace and agent features are experimental,
 and the macOS diagnostic provides partial evidence only. Platform coverage
 and published release support remain limited.

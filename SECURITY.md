@@ -1,6 +1,6 @@
 # Security and vulnerability reporting
 
-The planned Assay Core v0.1.0 source release is experimental software with
+The Assay Core v0.1.0 source release is experimental software with
 best-effort maintenance.
 Historical verification covers macOS and the conditions described in the
 project's review records.
@@ -56,8 +56,8 @@ Reports about v0.1.0 are welcome. Include the revision, operating system,
 and a concise description. Share only the supporting material needed to
 understand the issue.
 
-GitHub private vulnerability reporting is the proposed route. Its availability
-for this project is unconfirmed. If a private report form is available from
-the repository's Security page, use it. Otherwise, a public issue may ask
-for a private contact route. Keep vulnerability details and supporting
-materials out of public issues.
+GitHub private vulnerability reporting is enabled. Sign in to GitHub and
+use the [private vulnerability reporting form](https://github.com/erikkowalski/assay-core-public/security/advisories/new).
+If you cannot access the form, a public issue may ask for a private contact
+route. Keep vulnerability details and supporting materials out of public
+issues.
